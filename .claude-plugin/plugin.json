@@ -1,0 +1,23 @@
+{
+  "name": "content-manager",
+  "version": "1.0.0",
+  "description": "Run a small video studio on your own computer: study what works, direct the voice, make the music and post everywhere.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "homepage": "https://mbai-group.com/open-source",
+  "repository": "https://github.com/mohanadbarakattt/video-studio-skills",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "content-creation",
+    "ffmpeg",
+    "youtube",
+    "tiktok",
+    "music-generation",
+    "text-to-speech",
+    "claude-skills",
+    "claude-code",
+    "agent-skills"
+  ]
+}
