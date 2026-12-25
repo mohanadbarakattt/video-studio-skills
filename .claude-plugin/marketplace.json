@@ -1,0 +1,14 @@
+{
+  "name": "video-studio-skills",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "Run a small video studio on your own computer: study what works, direct the voice, make the music and post everywhere.",
+  "plugins": [
+    {
+      "name": "content-manager",
+      "source": "./",
+      "description": "Run a small video studio on your own computer: study what works, direct the voice, make the music and post everywhere."
+    }
+  ]
+}
